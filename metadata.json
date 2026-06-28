@@ -1,0 +1,6 @@
+{
+  "name": "Semarang Smart Parking",
+  "description": "A smart parking application for Semarang featuring IoT integration, Haversine nearest location search, and A-Star navigation.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
